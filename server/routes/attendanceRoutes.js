@@ -1,10 +1,10 @@
 import {Router} from 'express';
 import { clockInOut, getAttendanceRecords } from '../controllers/attendanceController.js';
-import { Protect } from '../middleware/authMiddleware.js';
+import { protect } from '../middleware/auth.js';
 
 const attendanceRouter = Router();
 
-attendanceRouter.post('/clock', Protect, clockInOut);
-attendanceRouter.get('/records', Protect, getAttendanceRecords);
+attendanceRouter.post('/clock', protect, clockInOut);
+attendanceRouter.get('/records', protect, getAttendanceRecords);
 
 export default attendanceRouter;

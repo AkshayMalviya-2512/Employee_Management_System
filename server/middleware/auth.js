@@ -1,6 +1,6 @@
-import { jwt } from "jsonwebtoken";
+import jwt  from "jsonwebtoken";
 
-export const product = (req, res, next) =>{
+export const protect = (req, res, next) =>{
     try{
         const authHeader = req.headers.authorization;
         if(!authHeader || !authHeader.startsWith("Bearer ")){

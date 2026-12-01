@@ -50,7 +50,7 @@ const employeeSchema = new mongoose.Schema({
         required: true
     },
     isDeleted: {
-        type: boolean,
+        type: Boolean,
         default: false
     },
     bio: {
