@@ -1,4 +1,3 @@
-import Employee from "../models/Employee";
 import bcrypt from "bcrypt";
 import User from "../models/User.js";
 import Employee from "../models/Employee.js";
