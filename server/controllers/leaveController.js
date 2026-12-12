@@ -83,7 +83,7 @@ export const getAllLeaves = async (req, res) => {
 
 
 //Update Leave Status
-//PUT  /api/leave/:id
+//PATCH  /api/leave/:id
 export const updateLeaveStatus = async (req, res) => {
   try {
     const { id } = req.params;

@@ -7,6 +7,7 @@ import authRouter from "./routes/authRoutes.js";
 import employeeRouter from "./routes/employeeRoutes.js";
 import profileRouter from "./routes/profileRoutes.js";
 import attendanceRouter from "./routes/attendanceRoutes.js"; 
+import leaveRouter from "./routes/leaveRoutes.js";
 
 const app = express();
 const PORT = process.env.PORT || 4000;
@@ -23,7 +24,8 @@ app.get('/', (req, res) => {
 app.use("/api/auth", authRouter)
 app.use("/api/employees", employeeRouter)
 app.use("/api/profile", profileRouter)
-app.use("/api/attendance", attendanceRouter); 
+app.use("/api/attendance", attendanceRouter);
+app.use("/api/leave", leaveRouter);
 
 await connectDB(); // Connect to MongoDB before starting the server
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
